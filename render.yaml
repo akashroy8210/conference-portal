@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: icseis-2027
+    runtime: static
+    branch: main
+    buildCommand: corepack pnpm install --frozen-lockfile && corepack pnpm build
+    staticPublishPath: out
+    autoDeployTrigger: off
+    envVars:
+      - key: NODE_VERSION
+        value: 24.16.0
+      - key: DEPLOY_TARGET
+        value: render

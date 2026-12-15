@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { conference } from "@/content/conference";
 
 export default function robots() {
