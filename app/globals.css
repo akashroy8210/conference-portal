@@ -1,6 +1,6 @@
 @tailwind base;
 
-/* ICSEIS 2027, design C: campus photograph. Brahmaputra blue + river teal on cool grey. */
+/* SEISCON 2027, design C: campus photograph. Brahmaputra blue + river teal on cool grey. */
 :root {
   --primary: #0C3B5E;
   --primary-deep: #0A2C46;
@@ -31,11 +31,11 @@ a:hover { color: var(--accent); }
 .site-header .bar { display: flex; align-items: center; gap: 16px; min-height: 68px; }
 .brand { display: flex; align-items: center; gap: 10px; font: 600 18px var(--sans); color: var(--ink); text-decoration: none; white-space: nowrap; }
 /* conf-logo.png is square with text under the emblem; crop to the emblem at small size */
-.brand-mark { position: relative; width: 44px; height: 44px; overflow: hidden; flex: none; }
-.brand-mark img { position: absolute; width: 86px; height: 86px; max-width: none; left: -21px; top: -11px; }
+.brand-mark { position: relative; width: 60px; height: 38px; overflow: hidden; flex: none; }
+.brand-mark img { position: absolute; width: 75px; height: 75px; max-width: none; left: -8px; top: -8px; }
 .nav { margin-left: auto; }
 .nav > ul { display: flex; list-style: none; margin: 0; padding: 0; }
-.nav a, .nav button { display: block; padding: 8px 8px; font: 500 14px var(--sans); color: var(--muted); text-decoration: none; background: none; border: 0; cursor: pointer; border-radius: 6px; }
+.nav a, .nav button { display: block; white-space: nowrap; padding: 8px 6px; font: 500 14px var(--sans); color: var(--muted); text-decoration: none; background: none; border: 0; cursor: pointer; border-radius: 6px; }
 .nav a:hover, .nav button:hover { color: var(--primary); }
 .nav a[aria-current="page"], .nav .has-current > button { color: var(--primary); box-shadow: inset 0 -2px 0 var(--primary); }
 .nav .dropdown { position: relative; }
@@ -45,7 +45,7 @@ a:hover { color: var(--accent); }
 .menu-btn { display: none; margin-left: auto; font: 600 14px var(--sans); background: none; border: 1.5px solid var(--rule); border-radius: 6px; padding: 8px 14px; color: var(--ink); cursor: pointer; }
 .progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: var(--accent); transform-origin: left; transform: scaleX(0); }
 
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   .menu-btn { display: block; }
   .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--rule); padding: 8px 20px 16px; }
   .nav.open { display: block; }

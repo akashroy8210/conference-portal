@@ -1,10 +1,10 @@
 /**
- * ICSEIS 2027: single source of truth for conference facts used across pages.
+ * SEISCON 2027: single source of truth for conference facts used across pages.
  */
 export const conference = {
-  acronym: "ICSEIS",
+  acronym: "SEISCON",
   year: "2027",
-  title: "ICSEIS 2027",
+  title: "SEISCON 2027",
   edition: "2nd",
   name: "2nd International Conference on Sustainable Electronics and Intelligent Sensing",
   dates: { range: "10–12 December 2027", startIso: "2027-12-10", endIso: "2027-12-12" },
@@ -12,12 +12,12 @@ export const conference = {
   venueShort: "IIT Guwahati, Assam, India",
   address: ["Indian Institute of Technology Guwahati", "Surjyamukhi Road, Amingaon, North Guwahati", "Guwahati, Assam 781039, India"],
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://event.iitg.ac.in/seiscon",
-  // shortcut: dummy contact and form link, replace with the real ones before going live
-  email: "ICSEIS-2027@iitg.ac.in",
+  email: "seiscon@iitg.ac.in",
   phone: "+91 92465 51868",
-  registrationUrl: "https://forms.gle/ICSEIS2027Registration",
+  // shortcut: dummy registration form link, replace with the real one before going live
+  registrationUrl: "https://forms.gle/SEISCON2027Registration",
   description:
-    "ICSEIS 2027 is the 2nd International Conference on Sustainable Electronics and Intelligent Sensing, jointly organised by IIT Guwahati, NIT Warangal and NIT Kurukshetra, held from 10–12 December 2027 at IIT Guwahati, Assam, India.",
+    "SEISCON 2027 is the 2nd International Conference on Sustainable Electronics and Intelligent Sensing, jointly organized by IIT Guwahati, NIT Warangal and NIT Kurukshetra, held from 10–12 December 2027 at IIT Guwahati, Assam, India.",
 };
 
 export const mailto = (subject) =>

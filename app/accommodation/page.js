@@ -13,7 +13,7 @@ export default function AccommodationPage() {
           <div className="prose">
             <p>The expenses towards travel and accommodation shall be borne by the participants.</p>
             <p>Details of on-campus guest house and hostel accommodation at {conference.venue} will be updated soon.</p>
-            <p className="note">For accommodation, please send an email to <a href={mailto("ICSEIS 2027 Accommodation")}>{conference.email}</a>.</p>
+            <p className="note">For accommodation, please send an email to <a href={mailto("SEISCON 2027 Accommodation")}>{conference.email}</a>.</p>
           </div>
         </div>
       </section>

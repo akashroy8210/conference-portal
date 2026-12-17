@@ -29,7 +29,7 @@ export default function Footer() {
         </div>
         <div className="legal">
           <span>Copyright © {conference.year} {conference.title}. All rights reserved.</span>
-          <span>Jointly organised by IIT Guwahati, NIT Warangal and NIT Kurukshetra</span>
+          <span>Jointly organized by IIT Guwahati, NIT Warangal and NIT Kurukshetra</span>
         </div>
       </div>
     </footer>

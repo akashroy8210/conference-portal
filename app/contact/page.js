@@ -16,7 +16,7 @@ export default function ContactPage() {
           <div className="panel">
             <h3>Write or call</h3>
             <p>Mobile: {conference.phone}<br />E-mail: <a href={mailto()}>{conference.email}</a></p>
-            <a className="btn" href={mailto("ICSEIS 2027 Enquiry")}>Email the organisers</a>
+            <a className="btn" href={mailto("SEISCON 2027 Enquiry")}>Email the organizers</a>
           </div>
         </div>
       </section>

@@ -12,7 +12,7 @@ export default function SchedulePage() {
           <h2>Programme</h2>
           <div className="prose">
             <p>The detailed programme schedule for {conference.title} will be published here as a downloadable PDF closer to the conference.</p>
-            <p className="note">For queries, write to us at <a href={mailto("ICSEIS 2027 Schedule")}>{conference.email}</a>.</p>
+            <p className="note">For queries, write to us at <a href={mailto("SEISCON 2027 Schedule")}>{conference.email}</a>.</p>
           </div>
         </div>
       </section>

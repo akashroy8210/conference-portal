@@ -1,5 +1,5 @@
 /**
- * ICSEIS 2027 committees, technical program committee and keynote speakers.
+ * SEISCON 2027 committees, technical program committee and keynote speakers.
  * Committee rows: [name, affiliation]. Patron and Honorary Chairs are not announced yet.
  */
 const IITG = "IIT Guwahati";

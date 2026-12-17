@@ -10,12 +10,11 @@ export default function ProceedingsPage() {
       <PageHero title="Conference Proceedings" />
       <section className="section">
         <div className="wrap two reveal">
-          <h2>Springer proceedings</h2>
+          <h2>IEEE Xplore proceedings</h2>
           <div className="prose">
-            <p>It is planned to publish the peer reviewed and selected papers of the conference as proceedings with Springer in their prestigious <strong>Lecture Notes in Electrical Engineering</strong> series.</p>
-            <p>For detailed instructions for authors and editors of conference proceedings, visit <a href="https://www.springer.com/us/authors-editors/conference-proceedings" target="_blank" rel="noopener noreferrer">springer.com/us/authors-editors/conference-proceedings</a>.</p>
-            <p>Select papers from the conference will be published by Springer as a proceedings book volume. Springer will conduct quality checks on the accepted papers and only papers that pass these checks will be published. Springer Nature does not charge any money for publication of Non-Open Access content. Abstracts/extended abstracts and short papers (less than 4 pages) are not considered for publication.</p>
-            <p className="note">All communication regarding the proceedings must be directed to the conference organizers or volume editors. Paper authors should not contact Springer Nature directly.</p>
+            <p>The peer reviewed and accepted papers of the conference will be published in the <strong>IEEE Xplore</strong> digital library, which is indexed in reputed databases such as Scopus.</p>
+            <p>Only papers that are accepted, registered and presented at the conference will be submitted for publication. Abstracts/extended abstracts and short papers (less than 4 pages) are not considered for publication.</p>
+            <p className="note">All communication regarding the proceedings must be directed to the conference organizers. Paper authors should not contact IEEE directly.</p>
           </div>
         </div>
       </section>
@@ -31,7 +30,7 @@ export default function ProceedingsPage() {
         <div className="wrap two reveal">
           <h2>Publishing &amp; indexing partners</h2>
           <div className="partners">
-            <figure style={{ margin: 0 }}><Image src={asset("/partners/springer.png")} alt="Springer" width={180} height={56} style={{ width: "auto", height: 56 }} /><figcaption className="muted">Lecture Notes in Electrical Engineering</figcaption></figure>
+            <figure style={{ margin: 0 }}><a href="https://ieeexplore.ieee.org/" target="_blank" rel="noopener noreferrer" style={{ display: "block", height: 56, font: "600 28px/56px var(--sans)", color: "#00629B", textDecoration: "none" }}>IEEE Xplore</a><figcaption className="muted">Digital library</figcaption></figure>
             <figure style={{ margin: 0 }}><Image src={asset("/partners/scopus.png")} alt="Scopus" width={180} height={56} style={{ width: "auto", height: 56 }} /><figcaption className="muted">Indexing database</figcaption></figure>
           </div>
         </div>

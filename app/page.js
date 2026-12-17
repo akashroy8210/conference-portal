@@ -15,19 +15,19 @@ export default function HomePage() {
           <h1>Sustainable Electronics and Intelligent Sensing</h1>
           <p className="acr">{conference.title}</p>
           <p className="when">{conference.venue}, {conference.dates.range}</p>
-          <div className="hero-logo"><Image src={asset("/conf-logo.png")} alt="ICSEIS 2027 logo" width={230} height={230} priority /></div>
+          <div className="hero-logo"><Image src={asset("/conf-logo.png")} alt="SEISCON 2027 logo" width={230} height={230} priority /></div>
         </div>
       </div>
 
       <div className="band">
         <div className="wrap">
           <div className="box">
-            <p className="sr-only">Jointly organised by</p>
+            <p className="sr-only">Jointly organized by</p>
             <Institutes />
             <dl className="facts">
               <div><dt>Dates</dt><dd>{conference.dates.range}</dd></div>
               <div><dt>Venue</dt><dd>{conference.venueShort}</dd></div>
-              <div><dt>Proceedings</dt><dd>Springer, Scopus indexed</dd></div>
+              <div><dt>Proceedings</dt><dd>IEEE Xplore, Scopus indexed</dd></div>
               <div>
                 <dt>Registration</dt>
                 <dd><a className="btn" href={conference.registrationUrl} target="_blank" rel="noopener noreferrer">Register now</a></dd>
@@ -48,7 +48,7 @@ export default function HomePage() {
               telecommunication technologies.
             </p>
             <p>
-              Jointly organised by <strong>IIT Guwahati</strong>, <strong>NIT Warangal</strong> and{" "}
+              Jointly organized by <strong>IIT Guwahati</strong>, <strong>NIT Warangal</strong> and{" "}
               <strong>NIT Kurukshetra</strong>, this conference provides a premier platform to foster interdisciplinary
               collaboration, promote cutting-edge research, and showcase transformative solutions that empower
               next-generation intelligent and connected systems.
@@ -76,7 +76,7 @@ export default function HomePage() {
           <div className="panel">
             <h3>Conference proceedings</h3>
             <p>
-              The accepted papers will be published in Springer conference proceedings, which will be indexed in
+              The accepted papers will be published in IEEE Xplore, which is indexed in
               reputed databases such as Scopus. Authors of accepted papers will have the opportunity to present their
               work at the conference and engage with a global audience of experts and practitioners in the field.
             </p>

@@ -14,7 +14,7 @@ export const metadata = {
   metadataBase: new URL(conference.url),
   title: { default: fullTitle, template: `%s | ${conference.title}` },
   description: conference.description,
-  keywords: ["ICSEIS 2027", "ICSEIS", "Sustainable Electronics", "Intelligent Sensing", "IIT Guwahati conference", "NIT Warangal", "NIT Kurukshetra", "6G Technologies"],
+  keywords: ["SEISCON 2027", "SEISCON", "Sustainable Electronics", "Intelligent Sensing", "IIT Guwahati conference", "NIT Warangal", "NIT Kurukshetra", "6G Technologies"],
   openGraph: { type: "website", locale: "en_IN", url: conference.url, title: fullTitle, description: conference.description, siteName: conference.title },
   robots: { index: true, follow: true },
 };

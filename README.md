@@ -1,7 +1,7 @@
-# ICSEIS 2027 Conference Portal
+# SEISCON 2027 Conference Portal
 
 2nd International Conference on Sustainable Electronics and Intelligent Sensing, 10–12 December 2027, IIT Guwahati.
-Jointly organised by IIT Guwahati, NIT Warangal and NIT Kurukshetra.
+Jointly organized by IIT Guwahati, NIT Warangal and NIT Kurukshetra.
 
 Next.js (App Router, JavaScript) with plain CSS in `app/globals.css` (Tailwind is kept only for its CSS reset).
 

@@ -50,7 +50,7 @@ const sections = [
 export default function AboutPage() {
   return (
     <>
-      <PageHero title="About Us" lead="The institutes, departments and city behind ICSEIS 2027." />
+      <PageHero title="About Us" lead="The institutes, departments and city behind SEISCON 2027." />
       {sections.map((s, i) => (
         <section className={`section${i % 2 ? " white" : ""}`} key={s.title}>
           <div className="wrap two reveal">
