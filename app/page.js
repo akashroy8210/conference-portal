@@ -1,96 +1,94 @@
-import HeroBento from "@/components/HeroBento";
-import ConferenceMeta from "@/components/ConferenceMeta";
-import AboutThematicRow from "@/components/AboutThematicRow";
-import ProceedingsAwardsBento from "@/components/ProceedingsAwardsBento";
-import IITGFeatureBento from "@/components/IITGFeatureBento";
-import JsonLd from "@/components/JsonLd";
-import { conference } from "@/content/conference";
-import { thematicAreas } from "@/content/tracks";
-
-export const metadata = {
-  title: "CISCON 2027 | 2nd International Conference on Sustainable Electronics and Intelligent Sensing",
-  description: "CISCON 2027 is the 2nd International Conference on Sustainable Electronics and Intelligent Sensing, organized by IIT Guwahati and held from 10–12 December 2027 in Guwahati, Assam, India.",
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    type: "website",
-    locale: "en_IN",
-    url: conference.url,
-    title: "CISCON 2027 | 2nd International Conference on Sustainable Electronics and Intelligent Sensing",
-    description: "CISCON 2027 is the 2nd International Conference on Sustainable Electronics and Intelligent Sensing, organized by IIT Guwahati and held from 10–12 December 2027 in Guwahati, Assam, India.",
-    siteName: "CISCON 2027",
-    images: [
-      {
-        url: conference.ogImage,
-        width: 1200,
-        height: 630,
-        alt: "CISCON 2027 at IIT Guwahati",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "CISCON 2027 | IIT Guwahati",
-    description: "CISCON 2027 is the 2nd International Conference on Sustainable Electronics and Intelligent Sensing, organized by IIT Guwahati.",
-    images: [conference.ogImage],
-  },
-};
+import Image from "next/image";
+import Link from "next/link";
+import Institutes from "@/components/Institutes";
+import { asset, conference, tracks } from "@/content/conference";
 
 export default function HomePage() {
-  const eventJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": conference.name,
-    "alternateName": "CISCON 2027",
-    "description": conference.description,
-    "startDate": conference.dates.startIso,
-    "endDate": conference.dates.endIso,
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": conference.venue,
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": conference.organizer.address.streetAddress,
-        "addressLocality": conference.organizer.address.addressLocality,
-        "addressRegion": conference.organizer.address.addressRegion,
-        "postalCode": conference.organizer.address.postalCode,
-        "addressCountry": "India"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 26.1878,
-        "longitude": 91.6916
-      }
-    },
-    "organizer": {
-      "@type": "CollegeOrUniversity",
-      "name": conference.organizer.name,
-      "url": conference.organizer.url
-    },
-    "about": thematicAreas.map((t) => t.title)
-  };
-
   return (
-    <div className="w-full space-y-2 sm:space-y-4">
-      <JsonLd data={eventJsonLd} />
+    <>
+      <div className="hero">
+        <div className="hero-bg" aria-hidden="true">
+          <Image src={asset("/IITG_administrative_bldg.jpg")} alt="" fill priority sizes="100vw" />
+        </div>
+        <div className="wrap">
+          <p className="edition">{conference.edition} International Conference on</p>
+          <h1>Sustainable Electronics and Intelligent Sensing</h1>
+          <p className="acr">{conference.title}</p>
+          <p className="when">{conference.venue}, {conference.dates.range}</p>
+          <div className="hero-logo"><Image src={asset("/conf-logo.png")} alt="SEISCON 2027 logo" width={230} height={230} priority /></div>
+        </div>
+      </div>
 
-      {/* Row 1: Hero — Bento Grid (Image 1: IITG Admin Building) */}
-      <HeroBento />
+      <div className="band">
+        <div className="wrap">
+          <div className="box">
+            <p className="sr-only">Jointly organized by</p>
+            <Institutes />
+            <dl className="facts">
+              <div><dt>Dates</dt><dd>{conference.dates.range}</dd></div>
+              <div><dt>Venue</dt><dd>{conference.venueShort}</dd></div>
+              <div><dt>Proceedings</dt><dd>IEEE Xplore, Scopus indexed</dd></div>
+              <div>
+                <dt>Registration</dt>
+                <dd><a className="btn" href={conference.registrationUrl} target="_blank" rel="noopener noreferrer">Register now</a></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
 
-      {/* Row 2: 4 Information Ribbon Metric Cards */}
-      <ConferenceMeta />
+      <section className="section">
+        <div className="wrap two reveal">
+          <h2>Overview of the conference</h2>
+          <div className="prose">
+            <p>
+              The <strong>{conference.name} ({conference.title})</strong> aims to bring together leading academicians,
+              researchers, scientists, and industry professionals from across the globe to discuss the latest innovations,
+              trends, and challenges in the fields of hardware systems, artificial intelligence, and advanced
+              telecommunication technologies.
+            </p>
+            <p>
+              Jointly organized by <strong>IIT Guwahati</strong>, <strong>NIT Warangal</strong> and{" "}
+              <strong>NIT Kurukshetra</strong>, this conference provides a premier platform to foster interdisciplinary
+              collaboration, promote cutting-edge research, and showcase transformative solutions that empower
+              next-generation intelligent and connected systems.
+            </p>
+            <p>
+              The event will feature <strong>keynote addresses, technical paper sessions, tutorials, panel discussions,
+              and industry exhibitions</strong> designed to facilitate dialogue and knowledge exchange between academia
+              and industry.
+            </p>
+          </div>
+        </div>
+      </section>
 
-      {/* Row 3: About CISCON 2027 & Thematic Areas */}
-      <AboutThematicRow />
+      <section className="section white">
+        <div className="wrap two">
+          <h2 className="reveal">Thematic areas</h2>
+          <ul className="tracks reveal-list">
+            {tracks.map((t) => <li key={t}>{t}</li>)}
+          </ul>
+        </div>
+      </section>
 
-      {/* Row 4: Conference Proceedings & Awards */}
-      <ProceedingsAwardsBento />
-
-      {/* Row 5: Hosted by IIT Guwahati (Image 2: IIT-Guwahati-1) */}
-      <IITGFeatureBento />
-    </div>
+      <section className="section">
+        <div className="wrap pair reveal-list">
+          <div className="panel">
+            <h3>Conference proceedings</h3>
+            <p>
+              The accepted papers will be published in IEEE Xplore, which is indexed in
+              reputed databases such as Scopus. Authors of accepted papers will have the opportunity to present their
+              work at the conference and engage with a global audience of experts and practitioners in the field.
+            </p>
+            <Link className="btn ghost" href="/proceedings">View proceedings details</Link>
+          </div>
+          <div className="panel">
+            <h3>Awards</h3>
+            <p>A best paper presentation award will be given in each track.</p>
+            <Link className="btn ghost" href="/registration">See registration fees</Link>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

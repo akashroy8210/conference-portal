@@ -2,6 +2,7 @@
   "name": "seiscon-2027",
   "version": "1.0.0",
   "private": true,
+  "packageManager": "pnpm@10.34.10",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

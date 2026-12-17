@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { conference } from "@/content/conference";
 
 export default function sitemap() {
@@ -5,6 +6,8 @@ export default function sitemap() {
     "",
     "/about",
     "/committee",
+    "/committee/technical-program",
+    "/proceedings",
     "/speakers",
     "/schedule",
     "/workshops",
@@ -12,12 +15,10 @@ export default function sitemap() {
     "/registration",
     "/accommodation",
     "/contact",
-    "/call-for-papers",
-    "/important-dates",
   ];
 
   return routes.map((route) => ({
-    url: `${conference.url}${route}`,
+    url: `${conference.url}${route}/`,
     lastModified: new Date().toISOString(),
     changeFrequency: "weekly",
     priority: route === "" ? 1.0 : route === "/about" ? 0.8 : 0.6,
